@@ -1,6 +1,6 @@
 cask "filemint" do
-  version "0.8.4"
-  sha256 "37d47f3fb0bfde0a5cb02012ad5085fc10e5d1f885949daa72fb585589859a18"
+  version "0.9.0"
+  sha256 "f9510620ef7f6566dd05ec02e7a3acf2fd5f27ec921b8976e644c61e84a15f37"
 
   url "https://github.com/FileMintApp/FileMint/releases/download/v#{version}/FileMint-#{version}.dmg"
   name "FileMint"
